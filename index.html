@@ -1,58 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Gimnasio PowerFit</title>
 </head>
 <body>
-<main>
-    <h1>Mundial de fútbol 2026</h1>
-    <h2>Todo lo que debes saber antes de la competición</h2>
-    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt dolorum totam, repellat dolores possimus dolorem quod eos inventore laborum eius adipisci nobis ipsa officiis minus veritatis magni neque nesciunt tempore.</p>
-    <p>Descubre las marcas asociadas</p>
-    <ul>
-      <li>
-        <a href="...">Nike</a>
-      </li>
-      <li>
-        <a href="...">Adidas</a>
-      </li>
-      <li>
-        <a href="...">Powerade</a>
-      </li>
-    </ul>
-  </main>
 
-<footer>
-    <img src="..." alt="">
-    <p>Todos los derechos reservados</p>
-    <ul>
-      <li>
-        <a href="...">Instagram</a>
-      </li>
-      <li>
-        <a href="...">LinkedIn</a>
-      </li>
-      <li>
-        <a href="...">Dribble</a>
-      </li>
-    </ul>
-  </footer>    
+    <header>
+        <h1>Gimnasio PowerFit</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
 
+    <section id="inicio">
+        <h2>Bienvenido a PowerFit</h2>
+        <p>
+            En PowerFit te ayudamos a alcanzar tus metas físicas con entrenadores certificados, 
+            equipo moderno y un ambiente motivador. ¡Empieza tu transformación hoy!
+        </p>
+        <img src="https://i.imgur.com/q7f8fct.jpeg" alt="Gimnasio moderno" width="400">
+    </section>
 
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <ul>
+            <li>Entrenamiento personalizado</li>
+            <li>Clases de CrossFit</li>
+            <li>Zumba y ritmos latinos</li>
+            <li>Área de pesas y cardio</li>
+            <li>Rutinas guiadas para principiantes</li>
+        </ul>
+    </section>
 
+    <section id="galeria">
+        <h2>Galería del Gimnasio</h2>
+        <p>Algunas imágenes de nuestras instalaciones:</p>
+        <img src="https://i.imgur.com/Sy8YHLP.jpeg" alt="Área de pesas" width="300">
+        <img src="https://i.imgur.com/zQ2lP2S.jpeg" alt="Zona de cardio" width="300">
+    </section>
 
-    <p>mi primer renglon</p>
-    <a href=""></a>
-    <img src="https://cdn.pixabay.com/photo/2024/10/17/15/44/woman-9127992_1280.jpg" alt="mujer con pañuelo en la cabeza" width="200">
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p>Déjanos tus datos para enviarte más información:</p>
 
-    <h1>Top 3 de radio</h1>
-    <ol>
-        <a href="https://open.spotify.com/intl-es " target="Spotify">
-        <li>Netflix</li>   
-       <li>Apple music</li>
-    </ol>
+        <form>
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+
+            <label for="email">Correo:</label>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="mensaje">Mensaje:</label><br>
+            <textarea id="mensaje" name="mensaje" rows="4" cols="40"></textarea><br><br>
+
+            <input type="submit" value="Enviar">
+        </form>
+
+        <p>También puedes seguirnos en nuestras redes:</p>
+        <a href="https://facebook.com" target="_blank">Facebook</a> |
+        <a href="https://instagram.com" target="_blank">Instagram</a>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Gimnasio PowerFit. Todos los derechos reservados.</p>
+    </footer>
+
 </body>
 </html>
-
